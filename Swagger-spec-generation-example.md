@@ -3,7 +3,7 @@ Below is an example of how to use a custom `mapActionToHandler` function to gene
 "use strict";
 const _ = require('lodash');
 const express = require('express');
-const createRouter = require('../lib/createRouter');
+const createRouter = require('express-laravel-router');
 const app = express();
 
 /**
