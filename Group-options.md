@@ -1,11 +1,11 @@
 The full group `options` object with their default values looks like this:
-```json
+```js
 {
-    "prefix": "/",
-    "middleware": [],
-    "namespace": "",
-    "patterns": {},
-    "meta": {}
+    "prefix": "/", // url prefix shared by all routes in this group
+    "middleware": [], // middleware shared by all routes in this group
+    "namespace": "", // namespace shared by all named routes in this group
+    "patterns": {}, // regex patterns shared by all route params in this group
+    "meta": {} // additional meta data to associate to all routes in this group
 }
 ```
 Note that all fields are optional, and any combination of fields can be used.
